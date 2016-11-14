@@ -73,7 +73,11 @@ catkin_init_workspace
 wstool init
 ```
 
-Configure the environment variables by adding the following lines in `~/.bashrc`:
+Configure the environment variables by adding the following lines in `~/.bashrc` (replace `indigo` for `kinetic` depending on the ROS version you are using).
+
+> **Note:** If you install a version of Gazebo newer than 7.3, you might need to
+adjust `gazebo-7.3` above. You can find out which version you are using by typing `gazebo --version` in your terminal.
+
 
 ```bash
 source /usr/share/gazebo-7/setup.sh
@@ -85,9 +89,6 @@ export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.3:${GAZEBO_RESOURCE_
 export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.3/models:${GAZEBO_MODEL_PATH}
 export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}
 ```
-
-> **Note:** If you install a version of Gazebo newer than 7.3, you might need to
-adjust `gazebo-7.3` above. You can find out which version you are using by typing ```gazebo --version``` in your terminal.
 
 Finally, build the package in your workspace using:
 
