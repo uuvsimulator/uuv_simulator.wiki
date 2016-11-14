@@ -121,3 +121,5 @@ roslaunch uuv_control_cascaded_pid joy_velocity.launch uuv_name:=rexrov model_na
 In this case ```model_name``` refers to the vehicle model, which can be different from the ```namespace```. It is a necessary parameter to load the correct controller and thruster allocation matrix coefficients. The joystick ID is already set zero as default. To find the correct joystick index, you can install and run `jstest-gtk`.
 
 > The mapping of the joystick teleoperation node is set as default for the XBox 360 controller. Remapping is possible by passing the correct indexes of the desired axes in the launch file located in the ```uuv_vehicle_teleop```.
+
+> Sometimes Gazebo takes a while to close. Try ```killall -9 gzserver gzclient``` in case that happens.
