@@ -27,6 +27,35 @@ After the installation of ROS Indigo, the following packages are also needed:
 sudo apt-get install gazebo7 libgazebo7-dev protobuf-compiler protobuf-c-compiler ros-indigo-gazebo7-msgs ros-indigo-gazebo7-plugins ros-indigo-gazebo7-ros ros-indigo-gazebo7-ros-control ros-indigo-gazebo7-ros-pkgs ros-indigo-effort-controllers ros-indigo-image-pipeline ros-indigo-image-common ros-indigo-perception ros-indigo-perception-pcl ros-indigo-robot-state-publisher ros-indigo-ros-base ros-indigo-viz python-wstool python-catkin-tools python-catkin-lint ros-indigo-hector-localization ros-indigo-joy ros-indigo-joy-teleop libopencv-dev
 ```
 
+To use the vehicles with robotic manipulators using ROS Indigo, it might also be necessary to use a different version of the ```ros-control``` packages listed below. In that case, clone the following repositories in the ```src``` folder.
+
+```
+git clone https://github.com/ros-controls/control_msgs.git
+cd control_msgs
+git checkout c0b322b
+cd ..
+
+git clone https://github.com/ros-controls/control_toolbox.git
+cd control_toolbox
+git checkout 5ccdc6d
+cd ..
+
+git clone https://github.com/ros-simulation/gazebo_ros_pkgs.git
+cd gazebo_ros_pkgs
+git checkout 231b76d
+cd ..
+
+git clone https://github.com/ros-controls/realtime_tools.git
+cd realtime_tools
+git checkout bf55298
+cd ..
+
+git clone https://github.com/ros-controls/ros_controllers.git
+cd ros_controllers
+git checkout b4dc152
+cd ..
+```
+
 If you installed ROS Kinetic, then install the following packages:
 
 ```
