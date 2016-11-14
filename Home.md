@@ -87,7 +87,7 @@ export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux
 ```
 
 > **Note:** If you install a version of Gazebo newer than 7.3, you might need to
-adjust `gazebo-7.3` above.
+adjust `gazebo-7.3` above. You can find out which version you are using by typing ```gazebo --version``` in your terminal.
 
 Finally, build the package in your workspace using:
 
