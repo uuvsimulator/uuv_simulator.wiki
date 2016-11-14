@@ -1,6 +1,6 @@
 # Example of scenario with the RexROV remotely operated underwater vehicle 
 
-In this package, the model of an ROV (remotely operated vehicle) is available in the subpackage `uuv_descriptions`. For this vehicle, the hydrodynamic parameters used are published in [Berg, 2012](http://www.diva-portal.org/smash/get/diva2:566076/FULLTEXT01.pdf) and is implemented in this package with a different thruster configuration.
+In this package, the model of an ROV (remotely operated vehicle) is available in the subpackage `uuv_descriptions`. For this vehicle, the hydrodynamic parameters used are published in [Berg, 2012](http://www.diva-portal.org/smash/get/diva2:566076/FULLTEXT01.pdf) and a different thruster configuration is used.
 
 ## Starting the underwater world
 
