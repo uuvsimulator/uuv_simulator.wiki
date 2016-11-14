@@ -17,7 +17,7 @@ This simulation package is a set of plugins for [Gazebo](http://www.gazebosim.or
 
 ## Requirements
 
-We assume you are using at least Ubuntu 14.04.4 LTS and ROS Indigo, even though the simulator package should also work with later versions (minor adjustments may be required). Please refer to the instructions for the ROS Indigo installation [here](http://wiki.ros.org/indigo/Installation/Ubuntu).
+We assume you are using at least Ubuntu 14.04.4 LTS and ROS Indigo, even though the simulator package should also work with later versions (minor adjustments may be required). Please refer to the instructions for ROS Indigo installation [here](http://wiki.ros.org/indigo/Installation/Ubuntu), and for ROS Kinetic [here](http://wiki.ros.org/kinetic/Installation/Ubuntu).
 
 ### Dependencies
 
