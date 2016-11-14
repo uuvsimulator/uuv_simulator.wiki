@@ -89,6 +89,13 @@ export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux
 > **Note:** If you install a version of Gazebo newer than 7.3, you might need to
 adjust `gazebo-7.3` above.
 
+Finally, build the package in your workspace using:
+
+```bash
+cd ~/catkin_ws
+catkin_make install
+```
+
 ## Example of usage
 
 Start an empty underwater environment:
