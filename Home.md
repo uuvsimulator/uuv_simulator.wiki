@@ -78,7 +78,7 @@ wstool init
 Configure the environment variables by adding the following lines in `~/.bashrc` (replace `indigo` for `kinetic` depending on the ROS version you are using).
 
 > **Note:** If you install a version of Gazebo newer than 7.3, you might need to
-adjust `gazebo-7.3` above. You can find out which version you are using by typing `gazebo --version` in your terminal.
+adjust `gazebo-7.3` below. You can find out which version you are using by typing `gazebo --version` in your terminal.
 
 
 ```bash
