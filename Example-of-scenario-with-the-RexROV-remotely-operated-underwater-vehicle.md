@@ -18,6 +18,8 @@ A scenario with animated waves named `ocean_waves.world` uses OGRE shaders for a
 roslaunch uuv_descriptions ocean_waves.launch
 ```
 
+> The animated waves are only a nice visual effect, but have no physical meaning for the time being. The sea surface is still taken as the horizontal plane crossing the origin. 
+
 ## Spawning the vehicle
 
 After one of the scenarios was started, the vehicle can be added to the simulation. In this example, an instance of the RexROV model will be spawned. This is done by running 
