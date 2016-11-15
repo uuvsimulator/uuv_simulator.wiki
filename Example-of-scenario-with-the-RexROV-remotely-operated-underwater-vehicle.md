@@ -4,7 +4,7 @@ In this package, the model of an ROV (remotely operated vehicle) is available in
 
 ## Starting the underwater world
 
-To use this ROV, first it is necessary to load one underwater scenario. There are currently three scenarios available in this package and any of them can be chosen for this example.
+To use this ROV, first it is necessary to load a underwater scenario. There are currently three scenarios available in this package and any of them can be chosen for this example.
 
 The scenario `empty_underwater.world` contains basically a flat seabed, a texturized sea surface and blue fog. It can be started as follows
 
