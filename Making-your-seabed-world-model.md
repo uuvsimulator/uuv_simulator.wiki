@@ -97,7 +97,7 @@ And the triangulated grid used for the creation of the seabed.
 
 ![Seabed](images/seabed/seabed_tri.png)
 
-Now a `seabed.stl` data was created. You can open it with [MeshLab](http://meshlab.sourceforge.net/) or [Blender](https://www.blender.org/). Here we will use Blender to show the surface. You can also use Blender to further edit the mesh, if needed.
+Now a `seabed.stl` data has been created. You can open it with [MeshLab](http://meshlab.sourceforge.net/) or [Blender](https://www.blender.org/). Here we will use Blender to show the surface. You can also use Blender to further edit the mesh, if needed.
 
 ![Seabed in Blender](images/seabed/seabed_blender.png)
 
