@@ -78,7 +78,7 @@ ax.axis('equal')
 # Create the mesh object
 seabed_mesh = mesh.Mesh(np.zeros(tri.triangles.shape[0], dtype=mesh.Mesh.dtype))
 
-# Setup the vectors
+# Set the vectors
 for i, f in enumerate(tri.triangles):
     for j in range(3):
         seabed_mesh.vectors[i][j] = output[f[j]]
