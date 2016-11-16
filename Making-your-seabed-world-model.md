@@ -112,7 +112,7 @@ cd ~/catkin_ws/src
 catkin_create_pkg uuv_descriptions_example
 cd uuv_descriptions_example
 mkdir world_models worlds launch
-mkdir world_models/seabed world_models/seabed
+mkdir world_models/seabed
 ```
 
 Let's create the files for our seabed model.
