@@ -15,8 +15,6 @@ If you are using this simulator for your publication, please cite:
 
 This simulation package is a set of plugins for [Gazebo](http://www.gazebosim.org/) for underwater robotics and [ROS](http://www.ros.org/) modules. The plugins allow the simulation of vehicles, thrusters, fins and a series of sensors. The Gazebo plugins are kept ROS-free so that they can extended to other middlewares, if desired.
 
-![RexROV](images/uuvsimulator_subsea.png)
-
 Check the [video](https://www.youtube.com/watch?v=6V_TR9i0k1Q) for simulation trials in the EU-project [SWARMs](http://swarms.eu/) using the UUV Simulator.
 
 ## Requirements
