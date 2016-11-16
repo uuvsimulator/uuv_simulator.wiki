@@ -1,6 +1,6 @@
 # Making you seabed world model
 
-The seabed can be critical in simulation scenarios where the objective is to use UUVs for bathymetric mapping, for example, or just to make the scenario look more realistic.
+The seabed can be critical in simulation scenarios where the objective is, for example, to use UUVs for bathymetric mapping or just to make the scenario look more realistic.
 
 Gazebo already has a feature to generate heightmaps from grayscale images and a tutorial for it can be seen [here](https://vimeo.com/58409707). This is a very quick way to setup a heightmap, but it can happen that its complexity might make the simulation run slower when trying to interact with it.
 
