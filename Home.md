@@ -1,5 +1,7 @@
 # Welcome to the UUV Simulator Wiki
 
+![RexROV](images/uuvsimulator_subsea.jpg)
+
 If you are using this simulator for your publication, please cite:
 
 ```latex
