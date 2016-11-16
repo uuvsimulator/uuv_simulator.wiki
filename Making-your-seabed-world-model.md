@@ -349,7 +349,7 @@ gazebo example_underwater.world
 
 ![Seabed world in Gazebo](images/seabed/gazebo_seabed_world.png)
 
-In this last step, we can create a launch file for our world. Create the launch file as follows
+In this last step, we can create a launch file for your world. Create the launch file as follows
 
 ```bash
 roscd uuv_descriptions_example
