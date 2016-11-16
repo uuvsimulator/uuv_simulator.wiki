@@ -32,6 +32,7 @@ z *= 0.05
 # Remember that Gazebo uses ENU (east-north-up) convention, so underwater
 # the Z coordinate will be negative
 z -= 3
+# Note: Gazebo will import your mesh in meters. 
 
 # Point clouds usually don't come in nice grids, so let's make it a (N, 3)
 # matrix just to show how it can be done. If you have outliers, you should
@@ -101,3 +102,280 @@ Now a `seabed.stl` data was created. You can open it with [MeshLab](http://meshl
 ![Seabed in Blender](images/seabed/seabed_blender.png)
 
 Now you need to create a [SDF](http://sdformat.org/) model description of your seabed to load it in Gazebo.
+
+## Creating the Gazebo seabed model
+
+To be able to load your seabed mesh in Gazebo, you need a SDF model describing it. Starting from the folder structure, let's create a new catkin package for this world description. The folder structure below is only a suggestion based on the structure used in this package.
+
+```bash
+cd ~/catkin_ws/src
+catkin_create_pkg uuv_descriptions_example
+cd uuv_descriptions_example
+mkdir world_models worlds launch
+mkdir world_models/seabed world_models/seabed
+```
+
+Let's create the files for our seabed model.
+
+```bash
+cd ~/catkin_ws/src/uuv_descriptions_example/worlds
+touch CMakeLists.txt
+cd ~/catkin_ws/src/uuv_descriptions_example/world_models
+touch CMakeLists.txt
+cd seabed
+touch CMakeLists.txt model.config model.sdf
+```
+
+Now copy the `seabed.stl` file into the folder `~/catkin_ws/src/uuv_descriptions_example/world_models/seabed`.  Starting with the `CMakeLists.txt` files, copy the text below to each file. In the file `world_models/CMakeLists.txt`, copy the file below
+
+```cmake
+set(dirs
+  seabed
+)
+
+foreach(dir ${dirs})
+  add_subdirectory(${dir})
+endforeach()
+```
+
+In `world_models/seabed/CMakeLists.txt`, the following should be used
+
+```cmake
+set(MODEL_NAME seabed)
+
+set (files
+  model.sdf
+  model.config
+  seabed.stl
+)
+install(FILES ${files} DESTINATION ${CMAKE_INSTALL_PREFIX}/share/gazebo-${GAZEBO_VERSION}/models/${MODEL_NAME})
+```
+
+Now the model files must be edited. For `world_models/seabed/model.config`
+
+```xml
+<?xml version="1.0"?>
+<model>
+  <name>Seabed</name>
+  <version>1.0</version>
+  <sdf version="1.5">model.sdf</sdf>
+
+  <author>
+    <name>John Doe</name>
+    <email>john.doe@email.com</email>
+  </author>
+
+  <description>
+    A nice seabed.
+  </description>
+
+</model>
+```
+
+And finally, for `world_models/seabed/model.sdf`. The materials used below come from the `ocean_box` model in `uuv_descriptions`. You can replace them for other textures. A sea surface is also added below.
+
+```xml
+<?xml version="1.0" ?>
+<sdf version="1.5">
+
+<model name="seabed">
+  <static>true</static>
+  <link name="seabed_link">
+
+  <visual name="surface">
+    <cast_shadows>false</cast_shadows>
+    <pose>0 0 0 0 0 0</pose>
+    <geometry>
+      <box>
+        <size>60 60 .1</size>
+      </box>
+    </geometry>
+    <material>
+      <script>
+        <uri>model://ocean_box/materials/scripts</uri>
+        <uri>model://ocean_box/materials/textures</uri>
+        <name>UUV/Water</name>
+      </script>
+    </material>
+  </visual>
+
+  <visual name="seafloor">
+    <pose>0 0 0 0 0 0</pose>
+    <geometry>
+      <mesh><uri>model://seabed/seabed.stl</uri><scale>1 1 1</scale></mesh>
+    </geometry>
+    <material>
+      <script>
+        <uri>model://ocean/materials/scripts</uri>
+        <uri>model://ocean/materials/textures</uri>
+        <name>Sand</name>
+      </script>
+    </material>
+  </visual>
+
+  <collision name="seafloor">
+    <pose>0 0 0 0 0 0</pose>
+    <geometry>
+      <mesh><uri>model://seabed/seabed.stl</uri><scale>1 1 1</scale></mesh>
+    </geometry>
+  </collision>
+
+  </link>
+</model>
+</sdf>
+```
+
+Now, replace contents in the file  `~/catkin_ws/src/uuv_descriptions_example/CMakeLists.txt` for the following
+
+```cmake
+cmake_minimum_required(VERSION 2.8.3)
+project(uuv_descriptions_example)
+
+find_package(catkin REQUIRED)
+find_package(gazebo REQUIRED) # this is only required to get gazebo's directories
+
+catkin_package()
+
+# Install models and world descriptions
+add_subdirectory(world_models)
+add_subdirectory(worlds)
+```
+
+If you followed the installation instructions [here](Home.md) and build the your workspace again as follows
+
+```bash
+cd ~/catkin_ws
+catkin_make install
+```
+
+and you will see a `Seabed` model in the list under the *Insert* tab. Open Gazebo and delete the `ground_plane` under the *Models* list, then select the `Seabed` model from the list under the *Insert* tab. The result can be seen below:
+
+![Seabed model in Gazebo](images/seabed/gazebo_seabed.png)
+
+## Creating a new Gazebo world
+
+Now that the model is done, you can create a Gazebo world to load your scenario with the seabed model. Create a new world file as follows
+
+```bash
+roscd uuv_descriptions_example
+cd worlds
+touch example_underwater.world
+```
+
+and copy the following in this new `example_underwater.world` file
+
+```xml
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <world name="example_underwater">
+    <physics name="default_physics" default="true" type="ode">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>500</real_time_update_rate>
+      <ode>
+        <solver>
+          <type>quick</type>
+          <iters>50</iters>
+          <sor>0.5</sor>
+        </solver>
+      </ode>
+    </physics>
+    <scene>
+      <ambient>0.01 0.01 0.01 1.0</ambient>
+      <sky>
+        <clouds>
+          <speed>12</speed>
+        </clouds>
+      </sky>
+      <shadows>1</shadows>
+    </scene>
+
+    <!-- Global light source -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <include>
+      <uri>model://seabed</uri>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+    <plugin name="underwater_world" filename="libuuv_underwater_world_ros_plugin.so">
+      <namespace>hydrodynamics</namespace>
+      <constant_current>
+        <topic>current_velocity</topic>
+        <velocity>
+          <mean>0</mean>
+          <min>-5</min>
+          <max>5</max>
+          <mu>0.0</mu>
+          <noiseAmp>0.0</noiseAmp>
+        </velocity>
+
+        <direction>
+          <mean>0</mean>
+          <min>-1.5707963267948966</min>
+          <max>1.5707963267948966</max>
+          <mu>0.0</mu>
+          <noiseAmp>0.0</noiseAmp>
+        </direction>
+      </constant_current>
+    </plugin>
+
+  </world>
+</sdf>
+```
+
+Now edit the file `~/catkin_ws/src/uuv_descriptions_example/worlds/CMakeLists.txt` and include the following
+
+```cmake
+find_package(gazebo REQUIRED)
+
+set (worlds
+  example_underwater.world
+)
+
+# Install all the world files
+install(FILES ${worlds}
+  DESTINATION ${CMAKE_INSTALL_PREFIX}/share/gazebo-${GAZEBO_VERSION}/worlds)
+```
+
+If you open the world file, Gazebo will already load the scenario with the seabed, sea surface and a sky.
+
+```bash
+cd ~/catkin_ws/src/uuv_descriptions_example/worlds
+gazebo example_underwater.world
+```
+
+![Seabed world in Gazebo](images/seabed/gazebo_seabed_world.png)
+
+In this last step, we can create a launch file for our world. Create the launch file as follows
+
+```bash
+roscd uuv_descriptions_example
+touch launch/example_underwater_world.launch
+```
+
+and include the following in the new `example_underwater_world.launch` file
+
+```xml
+<launch>
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+        <arg name="world_name" value="worlds/example_underwater.world"/>
+        <arg name="paused" value="false"/>
+        <arg name="use_sim_time" value="true"/>
+        <arg name="gui" value="true"/>
+        <arg name="headless" value="false"/>
+        <arg name="debug" value="false"/>
+        <arg name="verbose" value="true"/>
+    </include>
+</launch>
+```
+
+Now you can launch your world using
+
+```bash
+roslaunch uuv_descriptions_example example_underwater_world.launch
+```
+
+Done! Now the custom seabed can be used for your simulation.
