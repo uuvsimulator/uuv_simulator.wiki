@@ -248,7 +248,7 @@ cd ~/catkin_ws
 catkin_make install
 ```
 
-and you will see a `Seabed` model in the list under the *Insert* tab. Open Gazebo and delete the `ground_plane` under the *Models* list, then select the `Seabed` model from the list under the *Insert* tab. The result can be seen below:
+you will see a `Seabed` model in the list under the *Insert* tab. Open Gazebo and delete the `ground_plane` under the *Models* list, then select the `Seabed` model from the list under the *Insert* tab. The result can be seen below:
 
 ![Seabed model in Gazebo](images/seabed/gazebo_seabed.png)
 
