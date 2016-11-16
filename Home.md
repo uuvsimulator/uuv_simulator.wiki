@@ -1,6 +1,6 @@
 # Welcome to the UUV Simulator Wiki
 
-![RexROV](images/uuvsimulator_subsea.jpg)
+![RexROV](images/uuvsimulator_subsea.png)
 
 If you are using this simulator for your publication, please cite:
 
