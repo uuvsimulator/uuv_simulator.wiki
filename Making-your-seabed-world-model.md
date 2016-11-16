@@ -89,11 +89,11 @@ seabed_mesh.save('seabed.stl')
 plt.show()
 ```
 
-Below the resulting heightmap
+Below you can see the resulting heightmap as an image
 
 ![Heightmap](images/seabed/seabed_image.png)
 
-And the triangulated grid used for the creation of the seabed.
+and the triangulated grid used for the creation of the seabed
 
 ![Seabed](images/seabed/seabed_tri.png)
 
