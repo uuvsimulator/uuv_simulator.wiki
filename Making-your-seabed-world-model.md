@@ -35,7 +35,7 @@ z -= 3
 # Note: Gazebo will import your mesh in meters. 
 
 # Point clouds usually don't come in nice grids, so let's make it a (N, 3)
-# matrix just to show how it can be done. If you have outliers, you should
+# matrix just to show how it can be done. If you have outliers or noise, you should
 # treat those values now.
 xyz = np.zeros(shape=(x.size, 3))
 xyz[:, 0] = x.flatten()
