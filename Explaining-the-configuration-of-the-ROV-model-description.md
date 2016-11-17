@@ -91,7 +91,9 @@ The hydrodynamic model implemented is [Fossen's equation of motion for underwate
 
 ## Thrusters
 
-The thrusters all have their individual frames and each runs its own instance of the thruster plugin. Therefore, the vehicle mesh must not contain the propellers. The propeller mesh, must be stored separately in the `mesh` folder.
+The thrusters all have their individual frames (see image below) and each runs its own instance of the thruster plugin. Therefore, the vehicle mesh should not contain the propellers. The propeller mesh must be stored separately in the `mesh` folder.
+
+![RexROV and thruster forces](https://github.com/uuvsimulator/uuv_simulator/wiki/images/rexrov_thrusters.png)
 
 To make the specification of the vehicle description easier, a thruster macro can be created, shown below in the snippet from this [file](https://github.com/uuvsimulator/uuv_simulator/blob/master/uuv_descriptions/models/rexrov/urdf/rexrov_base.xacro). It creates a "place holder" link that will be installed on the vehicle frame on a given pose. This link has no meaninful physical meaning mainly due to the fact that many vehicles have their thrusters installed inside their collision geometries and this could lead to internal collisions in the simulation environment.
 
