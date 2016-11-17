@@ -117,8 +117,6 @@ Having this link will provide information about the relative pose of the thruste
       </geometry>
     </visual>
     <collision>
-      <!-- todo: gazebo needs a collision volume or it will ignore the pose of
-         the joint that leads to this link (and assume it to be the identity) -->
       <geometry>
         <cylinder length="0.000001" radius="0.000001"/>
       </geometry>
