@@ -90,7 +90,7 @@ roslaunch uuv_descriptions_example upload_rov_example.launch
   <xacro:arg name="namespace" default="rov_example"/>
 
   <!-- Include the ROV macro file -->
-  <xacro:include filename="$(find uuv_descriptions_example)/models/rov_example/urdf/rov_example_base.urdf.xacro"/>
+  <xacro:include filename="$(find uuv_descriptions_example)/models/rov_example/urdf/rov_example_base.xacro"/>
 
   <!-- Create the rov_example -->
   <xacro:rov_example_base namespace="$(arg namespace)" debug="$(arg debug)"/>
