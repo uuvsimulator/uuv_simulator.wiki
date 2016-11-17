@@ -271,7 +271,7 @@ The templates for each file created can be seen below, change them to your model
 </robot>
 ```
 
-## `urdf/rov_example_snippets.xacro`
+## `urdf/rov_example_sensors.xacro`
 
 ```xml
 <?xml version="1.0"?>
@@ -328,7 +328,7 @@ The templates for each file created can be seen below, change them to your model
 </robot>
 ```
 
-## `urdf/rov_example_thrusters.xacro`
+## `urdf/rov_example_snippets.xacro`
 
 ```xml
 <?xml version="1.0"?>
@@ -515,7 +515,7 @@ The templates for each file created can be seen below, change them to your model
 </robot>
 ```
 
-## `urdf/rov_example_sensors.xacro`
+## `urdf/rov_example_thrusters.xacro`
 
 ```xml
 <?xml version="1.0"?>
