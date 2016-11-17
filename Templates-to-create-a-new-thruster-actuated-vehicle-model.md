@@ -414,7 +414,8 @@ The templates for each file created can be seen below, change them to your model
         ----------------------------------------------------
         ----------------------------------------------------
         Choose one of the propeller dynamics models below for your implementation
-        This will describe the dynamic model of the state variable of your thruster unit
+        This will describe the dynamic model for the state variable of your thruster unit,
+        which can be, e.g., the angular velocity of the propeller.
         ----------------------------------------------------
         ---------------------------------------------------->
 
