@@ -15,7 +15,11 @@ touch urdf/rov_example_thrusters.xacro
 touch urdf/rov_example_sensors.xacro
 ```
 
-The templates for each file created can be seen below, edit them to make your model. You can use the RexROV model description and the package configuration files in the `uuv_descriptions` package as a reference as well.
+The templates for each file created can be seen below, edit them to make your model. You can use the RexROV model description and the package configuration files in the `uuv_descriptions` package as a reference as well. To launch the new model in the example below, use (don't forget to change the package and model names)
+
+```bash
+roslaunch uuv_descriptions_example upload_rov_example.launch
+```
 
 ## `launch/upload_rov_example.launch`
 
