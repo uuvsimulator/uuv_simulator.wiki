@@ -68,7 +68,7 @@ sudo apt-get install ros-kinetic-gazebo-msgs ros-kinetic-gazebo-plugins ros-kine
 
 ### Creating and configuring a workspace
 
-If you don't have the ROS workspace yet, you should run the following:
+If you don't have the ROS workspace yet, you should run the following and then clone the `uuv_simulator` package in the `~/catkin_ws/src` folder:
 
 ```bash
 mkdir -p ~/catkin_ws/src
