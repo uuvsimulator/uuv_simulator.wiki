@@ -306,7 +306,7 @@ and copy the following in this new `example_underwater.world` file
         <topic>current_velocity</topic>
         <velocity>
           <mean>0</mean>
-          <min>-5</min>
+          <min>0</min>
           <max>5</max>
           <mu>0.0</mu>
           <noiseAmp>0.0</noiseAmp>
