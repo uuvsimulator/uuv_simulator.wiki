@@ -44,7 +44,7 @@ to have your folders properly installed.
 
 The [thruster manager node](https://github.com/uuvsimulator/uuv_simulator/blob/master/uuv_control/uuv_thruster_manager/scripts/thruster_allocator.py) will use the settings in the configuration file to search for the transformations between the vehicle's `base_link` and each thruster to generate the thruster allocation matrix. This can be done every time you use the thruster manager to command the thrusters, but you can also store the thruster allocation matrix for a faster initialization of the controllers.
 
-Once it is configured, the thruster manager will subscribe to a ROS topic `/rov_example/thruster_manager/input` to receive message of the type [`geometry_msgs/Wrench`](http://docs.ros.org/api/geometry_msgs/html/msg/Wrench.html) and then computes the individual thrust efforts to each thruster unit.
+Once it is configured, the thruster manager will subscribe to a ROS topic `/rov_example/thruster_manager/input` to receive messages of the type [`geometry_msgs/Wrench`](http://docs.ros.org/api/geometry_msgs/html/msg/Wrench.html) and then computes the individual thrust efforts to each thruster unit. You can also use the thruster manager for your specific control applications by publishing this wrench message.
 
 First, create a new configuration file for your thruster manager:
 
