@@ -368,7 +368,7 @@ Check the [RexROV example](https://github.com/uuvsimulator/uuv_simulator/wiki/Ex
 
 > If you have a XBox 360 controller, keep the LB button pressed while controlling your vehicle. This is done so that it is possible to switch and also control the manipulator using the same controller.
 
-You can create also create a launch file to help you start this scenario:
+You can create also a launch file to help you start this scenario:
 
 ```bash
 cd ~/catkin_ws/src/uuv_control_example
