@@ -201,7 +201,7 @@ and just run
 roslaunch uuv_control_example reset_tam.launch
 ```
 
-You can see that the TAM was generated successfully if you see an output similar to this in the terminal (the following output was create with the `rexrov` model)
+You can see that the TAM was generated successfully if you see an output similar to this in the terminal (the following output was created with the `rexrov` model)
 
 ```bash
 output_dir= /home/my_home/catkin_ws/src/uuv_simulator/uuv_control/uuv_thruster_manager/config/rexrov
