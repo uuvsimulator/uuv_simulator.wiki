@@ -15,11 +15,9 @@ touch urdf/rov_example_thrusters.xacro
 touch urdf/rov_example_sensors.xacro
 ```
 
-The templates for each file created can be seen below, edit them to make your model. You can use the RexROV model description and the package configuration files in the `uuv_descriptions` package as a reference as well. To launch the new model in the example below, use (don't forget to change the package and model names)
+The templates for each file created can be seen below, edit them to make your model. You can use the RexROV model description and the package configuration files in the `uuv_descriptions` package as a reference as well.
 
-```bash
-roslaunch uuv_descriptions_example upload_rov_example.launch
-```
+# Model description templates
 
 ## `launch/upload_rov_example.launch`
 
@@ -138,7 +136,7 @@ roslaunch uuv_descriptions_example upload_rov_example.launch
 
   <!-- Visual mesh file for the vehicle, usually in DAE (Collada) format -->
   <xacro:property name="visual_mesh_file" value="file://$(find uuv_descriptions_example)/models/rov_example/mesh/vehicle.dae"/>
-  
+
   <!-- Collision geometry mesh, usually in STL format (it is recommended to keep
   this geometry as simple as possible to improve the performance the physics engine
   regarding the computation of collision forces) -->
@@ -339,7 +337,7 @@ roslaunch uuv_descriptions_example upload_rov_example.launch
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
   <!-- Provide the propeller mesh in a separate file with the rotation axis
-  over propeller's frame X-axis in DAE (Collada) or STL format. 
+  over propeller's frame X-axis in DAE (Collada) or STL format.
   -->
   <xacro:property name="prop_mesh_file" value="file://$(find uuv_descriptions_example)/models/rov_example/mesh/propeller.dae"/>
 
@@ -545,4 +543,18 @@ roslaunch uuv_descriptions_example upload_rov_example.launch
   </xacro:thruster_macro>
 
 </robot>
+```
+
+# Starting your new model in Gazebo
+
+To launch the new model for this example, use (don't forget to change the package and model names)
+
+```bash
+roslaunch uuv_descriptions ocean_waves.launch
+```
+
+and then
+
+```bash
+roslaunch uuv_descriptions_example upload_rov_example.launch
 ```
