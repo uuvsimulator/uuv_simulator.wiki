@@ -20,7 +20,7 @@ catkin_create_pkg uuv_control_example
 mkdir -p config/rov_example launch
 ```
 
-For this example, you can set copy the following lines into the file `~/catkin_ws/src/uuv_control_example/CMakeLists.txt`
+For this example, you can copy the following lines into the file `~/catkin_ws/src/uuv_control_example/CMakeLists.txt`
 
 ```cmake
 cmake_minimum_required(VERSION 2.8.3)
