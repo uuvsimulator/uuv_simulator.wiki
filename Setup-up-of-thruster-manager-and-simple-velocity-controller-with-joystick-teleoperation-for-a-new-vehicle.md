@@ -69,9 +69,9 @@ thruster_manager:
     output: [0, 1, 2, 3]
 ```
 
-The most important items in the file above are the `max_thrust` (the absolute thrust force saturation value) and the `conversion_fcn` and `conversion_fcn_params` parameters.
+The most important items in the file above are the `max_thrust` (the absolute maximum for the thrust force at each thruster) and the `conversion_fcn` and `conversion_fcn_params` parameters.
 
-As explained in this [tutorial](Templates-to-create-a-new-thruster-actuated-vehicle-model.md), the thruster units have to be configured for a dynamic model and a conversion curve to generate the output thrust. If you used the following setup for your thruster's conversion curve
+As explained in this [tutorial](Templates-to-create-a-new-thruster-actuated-vehicle-model.md), the thruster units have to be configured with a dynamic model and a conversion curve to generate the thrust force. If you used the following setup for your thruster's conversion curve
 
 ```xml
 <conversion>
