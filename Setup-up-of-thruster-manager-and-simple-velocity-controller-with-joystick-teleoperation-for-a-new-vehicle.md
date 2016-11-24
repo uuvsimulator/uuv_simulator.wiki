@@ -12,7 +12,7 @@ sudo apt-get install ros-kinetic-joy ros-kinetic-joy-teleop
 
 # Creating a package for configuration and launch files
 
-Again for this example, you can create a new catkin package for your controller configuration files. This can be done as follows:
+Again for this example you can create a new catkin package for your controller configuration files. This can be done as follows:
 
 ```bash
 cd ~/catkin_ws/src
