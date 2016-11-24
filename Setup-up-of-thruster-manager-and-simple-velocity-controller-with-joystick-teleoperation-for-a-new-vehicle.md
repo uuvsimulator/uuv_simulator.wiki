@@ -150,7 +150,7 @@ If started as
 roslaunch uuv_control_example thruster_manager.launch
 ```
 
-this file will try to first find the `TAM.yaml` with the thruster allocation matrix, and if it fails, it will calculate the matrix using the information in `tf`.
+this node will try to first find the `TAM.yaml` with the thruster allocation matrix, and if it fails, it will calculate the matrix using the information in `tf`.
 
 If the `reset_tam` flag is set to `true` as follows
 
