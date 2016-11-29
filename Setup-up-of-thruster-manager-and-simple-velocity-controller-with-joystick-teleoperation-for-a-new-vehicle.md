@@ -71,6 +71,31 @@ thruster_manager:
     output: [0, 1, 2, 3]
 ```
 
+If you have different models for each individual thruster, you can assign a model for each thruster as follows:
+
+```yaml
+thruster_manager:
+  tf_prefix: rov_example
+  base_link: base_link
+  thruster_topic_prefix: thrusters/
+  thruster_topic_suffix: /input
+  thruster_frame_base: thruster_
+  max_thrust: 100.0
+  timeout: -1
+  update_rate: 50
+  conversion_fcn: 
+    - custom
+    - custom
+    - custom
+  conversion_fcn_params:
+    - input: [0, 1, 2, 3]       
+      output: [0, 1, 2, 3]       
+    - input: [0, 1, 2, 3]       
+      output: [0, 1, 2, 3]       
+    - input: [0, 1, 2, 3]       
+      output: [0, 1, 2, 3]       
+```
+
 The most important items in the file above are the `max_thrust` (the absolute maximum for the thrust force at each thruster) and the `conversion_fcn` and `conversion_fcn_params` parameters.
 
 As explained in this [tutorial](Templates-to-create-a-new-thruster-actuated-vehicle-model.md), the thruster units have to be configured with a dynamic model and a conversion curve to generate the thrust force. If you used the following setup for your thruster's conversion curve
