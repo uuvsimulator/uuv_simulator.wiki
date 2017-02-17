@@ -9,7 +9,8 @@ If you are using this simulator for your publication, please cite:
   year      = {2016},
   pages     = {1-8},
   month     = {September},
-  booktitle = {OCEANS'16 MTS/IEEE Monterey}
+  booktitle = {OCEANS'16 MTS/IEEE Monterey},
+  doi       = {10.1109/OCEANS.2016.7761080}
 }
 ```
 
