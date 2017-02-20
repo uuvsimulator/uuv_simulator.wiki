@@ -24,6 +24,8 @@ Check the [video](https://www.youtube.com/watch?v=6V_TR9i0k1Q) for simulation tr
 
 We assume you are using at least Ubuntu 14.04.4 LTS and ROS Indigo, even though the simulator package should also work with later versions (minor adjustments may be required). Please refer to the instructions for ROS Indigo installation [here](http://wiki.ros.org/indigo/Installation/Ubuntu), and for ROS Kinetic [here](http://wiki.ros.org/kinetic/Installation/Ubuntu).
 
+> **Note:** If you have to install Gazebo separately, try installing ROS before installing the Gazebo packages. If you are going to use **ROS Kinetic**, Gazebo 7 should be installed when downloading ```ros-kinetic-desktop-full```, so there is no need to install Gazebo later on. If you are going to use **ROS Indigo**, you should install Gazebo 7 afterwards, since Indigo's default version is Gazebo 2. For the Gazebo installation instructions, follow this [link](http://gazebosim.org/tutorials?tut=install_ubuntu).
+
 ### Dependencies
 
 After the installation of ROS Indigo, the following packages are also needed:
