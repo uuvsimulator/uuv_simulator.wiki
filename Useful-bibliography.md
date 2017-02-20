@@ -12,3 +12,7 @@
 ## ROVs
 
 - [V. Berg. "Development and Commissioning of a DP system for ROV SF 30k." Master's thesis, Institutt for marin teknikk, 2012.](http://ntnu.diva-portal.org/smash/record.jsf?pid=diva2%3A566076&dswid=1261)
+
+## Gazebo and ROS
+
+- [J. O'Kane. "A Gentle Introduction to ROS." 2014](https://cse.sc.edu/~jokane/agitr/agitr-letter.pdf)
