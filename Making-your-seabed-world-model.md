@@ -10,6 +10,12 @@ Another option is to take an existent point cloud of a seabed and convert it int
 
 Measurement data can be sparse and have outliers that need to be removed before generating the mesh. The script below is an example on how the measurement data can be interpolated into a grid and later converted into an STL file. For this example, we will use the test surface available in the `matplotlib` package, but you should replace it with your own point cloud data. You will also need the packages `numpy`, `scipy` and [`numpy-stl`](http://numpy-stl.readthedocs.io/en/latest/usage.html#creating-mesh-objects-from-a-list-of-vertices-and-faces).
 
+To install the necessary packages, you can use ```pip``` (```sudo apt-get install python-pip``` to install this tool, if necessary), and then
+
+```bash
+sudo pip install numpy scipy matplotlib numpy-stl
+```
+
 Change the code below to your needs.
 
 ```python
