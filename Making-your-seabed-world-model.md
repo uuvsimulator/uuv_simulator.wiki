@@ -263,6 +263,11 @@ catkin_package()
 # Install models and world descriptions
 add_subdirectory(world_models)
 add_subdirectory(worlds)
+
+# Install launch files
+install(DIRECTORY launch/
+        DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
+        PATTERN "*~" EXCLUDE)
 ```
 
 If you followed the installation instructions [here](Home.md) and build the your workspace again as follows
