@@ -38,7 +38,7 @@ z *= 0.05
 # Remember that Gazebo uses ENU (east-north-up) convention, so underwater
 # the Z coordinate will be negative
 z -= 3
-# Note: Gazebo will import your mesh in meters. 
+# Note: Gazebo will import your mesh in meters.
 
 # Point clouds usually don't come in nice grids, so let's make it a (N, 3)
 # matrix just to show how it can be done. If you have outliers or noise, you should
@@ -103,9 +103,27 @@ and the triangulated grid used for the creation of the seabed
 
 ![Seabed](images/seabed/seabed_tri.png)
 
-Now a `seabed.stl` data has been created. You can open it with [MeshLab](http://meshlab.sourceforge.net/) or [Blender](https://www.blender.org/). Here we will use Blender to show the surface. You can also use Blender to further edit the mesh, if needed.
+Now a `seabed.stl` data has been created or you can download it [here](files/seabed.stl). You can open it with [MeshLab](http://meshlab.sourceforge.net/) or [Blender](https://www.blender.org/). Here we will use Blender to show the surface. You can also use Blender to further edit the mesh, if needed.
 
 ![Seabed in Blender](images/seabed/seabed_blender.png)
+
+Even though the surface is ready, if you import it in Gazebo as it is you might not be able to have contact forces if you hit the seabed with your robot. One way to solve it is to import the STL in Blender using the STL importer tool
+
+![Importing STL meshes in Blender](images/seabed/import_stl_blender.png)
+
+and once the surface is uploaded, go to the **Modifiers** section of the right panel as follows
+
+![Modifier tool](images/seabed/modifier_blender.png)
+
+and choose the option **Solidify** in the **Add modifier** popup menu.
+
+![Solidify](images/seabed/solidify.png)
+
+Enter a value for the surface's thickness as shown below and click on the button **Apply**.
+
+![Adding thickness](images/seabed/thickness.png)
+
+You can now export you surface again using the STL exporter tool.
 
 Now you need to create a [SDF](http://sdformat.org/) model description of your seabed to load it in Gazebo.
 
