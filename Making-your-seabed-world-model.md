@@ -129,7 +129,9 @@ Now you need to create a [SDF](http://sdformat.org/) model description of your s
 
 ## Creating the Gazebo seabed model
 
-For these further steps, you will need to have followed the [installation and configuration instructions tutorials](https://github.com/uuvsimulator/uuv_simulator/wiki). For all the following steps, the files can be downloaded [here](files/tutorial_seabed.zip).To be able to load your seabed mesh in Gazebo, you need a SDF model describing it. Starting from the folder structure, let's create a new catkin package for this world description. The folder structure below is only a suggestion based on the structure used in this package.
+For these further steps, you will need to have followed the [installation and configuration instructions tutorials](https://github.com/uuvsimulator/uuv_simulator/wiki). For all the following steps, the files described below can be downloaded as a ```catkin``` package [here](files/tutorial_seabed.zip). Just extract the files in you catkin workspace, e.g. ```~/catkin_ws/src```, and it won't be necessary to generate the files as described below. If you want a step-by-step tutorial on how to generate these files, keep reading the following sections.
+
+To be able to load your seabed mesh in Gazebo, you need a SDF model describing it. Starting from the folder structure, let's create a new catkin package for this world description. The folder structure below is only a suggestion based on the structure used in this package.
 
 ```bash
 cd ~/catkin_ws/src
