@@ -46,11 +46,8 @@ For the teleoperation node to work, the correct joystick index must be given. Yo
 
 ![jstest-gtk screen](images/jstest.png)
 
-Note that the teleoperation node is set up such that the velocity reference is generated only while the deadman button is pressed. In the default configuration for the XBox 360 controller, the deadman button is the LB button.
-
 For the XBox 360 controller, the controls are the following:
 
-* *LB button*: deadman button, keep it pressed to activate the vehicle control.
 * *Left/Right Axis stick left*: Yaw
 * *Up/Down Axis stick left*: Z
 * *Left/Right Axis stick right*: Y
