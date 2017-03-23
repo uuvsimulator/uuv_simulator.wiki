@@ -79,6 +79,7 @@ cd ~/catkin_ws/src
 catkin_init_workspace
 wstool init
 ```
+> You can install the package `wstool` using `sudo pip install wstool`.
 
 Configure the environment variables by adding the following lines in `~/.bashrc` (replace `kinetic` with `indigo` depending on the ROS version you are using).
 
