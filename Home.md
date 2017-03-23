@@ -80,24 +80,24 @@ catkin_init_workspace
 wstool init
 ```
 
-Configure the environment variables by adding the following lines in `~/.bashrc` (replace `indigo` for `kinetic` depending on the ROS version you are using).
+Configure the environment variables by adding the following lines in `~/.bashrc` (replace `kinetic` with `indigo` depending on the ROS version you are using).
 
-> **Note:** If you install a version of Gazebo newer than 7.3, you might need to
-adjust `gazebo-7.3` below. You can find out which version you are using by typing `gazebo --version` in your terminal.
+> **Note:** If you install a version of Gazebo newer than 7.0, you might need to
+adjust `gazebo-7.0` below. You can find out which version you are using by typing `gazebo --version` in your terminal.
 
 
 ```bash
 source /usr/share/gazebo-7/setup.sh
-source /opt/ros/indigo/setup.bash
+source /opt/ros/kinetic/setup.bash
 source $HOME/catkin_ws/devel/setup.sh
 
 export GAZEBO_PREFIX=$HOME/catkin_ws/install
-export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.3:${GAZEBO_RESOURCE_PATH}
-export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.3/models:${GAZEBO_MODEL_PATH}
+export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0:${GAZEBO_RESOURCE_PATH}
+export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL_PATH}
 export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}
 ```
 
-Finally, clone the UUV simulator package in the folder ```~/catkin_ws/src``` and build your workspace using:
+After saving this changes, remember to source the ```.bashrc``` by either typing ```source ~/.bashrc``` in your terminal or reopening the terminal. Finally, clone the UUV simulator package in the folder ```~/catkin_ws/src``` and build your workspace using:
 
 ```bash
 cd ~/catkin_ws
