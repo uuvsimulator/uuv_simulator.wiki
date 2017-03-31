@@ -547,7 +547,7 @@ The templates for each file created can be seen below, edit them to make your mo
 
 # Starting your new model in Gazebo
 
-To launch the new model for this example, use (don't forget to change the package and model names)
+Build your workspace again before testing your new model with `catkin_make install`. To launch the new model for this example, use (don't forget to change the package and model names)
 
 ```bash
 roslaunch uuv_descriptions ocean_waves.launch
