@@ -27,6 +27,7 @@ touch scripts/tutorial_dp_controller.py
 This file will have the implementation of the controller named `TutorialDPController`, a very simple PID controller, as shown below.
 
 ```python
+#!/usr/bin/env python
 import rospy
 import numpy as np
 from uuv_control_interfaces import DPControllerBase
