@@ -1,3 +1,5 @@
+For the following tutorial, all the files can also be seen in the [`uuv_tutorial_seabed_world` package](https://github.com/uuvsimulator/uuv_simulator/tree/master/uuv_tutorials/uuv_tutorial_seabed_world).
+
 # Making you seabed world model
 
 The seabed can be critical in simulation scenarios where the objective is, for example, to use UUVs for bathymetric mapping or just to make the scenario look more realistic.
