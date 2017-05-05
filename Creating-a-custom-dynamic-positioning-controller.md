@@ -79,7 +79,7 @@ class TutorialDPController(DPControllerBase):
     def update_controller(self):
         if not self.odom_is_init:
             return
-        self._int = 0.5 * (self.error_pose_euler - self._error_pose) * self._dt
+        self._int = 0.5 * (self.error_pose_euler + self._error_pose) * self._dt
         self._error_pose = self.error_pose_euler
         tau = np.dot(self._Kp, self.error_pose_euler) + np.dot(self._Kd, self._errors['vel']) + np.dot(self._Ki, self._int)
         self.publish_control_wrench(tau)
