@@ -1,4 +1,4 @@
-Here are some templates that can be used when creating a new vehicle model actuated only with thrusters. Following the folder standard for model descriptions, this example will use the catkin package name `uuv_descriptions_example` and the vehicle model `rov_example`. To create a new package and the folder structure use the following commands
+For the following tutorial, all the files can also be found in the [uuv_tutorial_rov_model](https://github.com/uuvsimulator/uuv_simulator/tree/master/uuv_tutorials/uuv_tutorial_rov_model). Here are some templates that can be used when creating a new vehicle model actuated only with thrusters. Following the folder standard for model descriptions, this example will use the catkin package name `uuv_descriptions_example` and the vehicle model `rov_example`. To create a new package and the folder structure use the following commands
 
 ```bash
 cd ~/catkin_ws/src
@@ -243,19 +243,29 @@ The templates for each file created can be seen below, edit them to make your mo
               0 0 0 0 0 0
               0 0 0 0 0 0
             </added_mass>
+            <!--
+            The linear damping coefficients can be provided as a diagonal (6 elements)
+            or a full matrix (36 coefficients), like the added-mass coefficients above
+            -->
             <linear_damping>
               0 0 0 0 0 0
             </linear_damping>
+            <!--
+            The linear damping coefficients proportional to the forward speed
+            can be provided as a diagonal (6 elements) or a full matrix (36 coefficients),
+            like the added-mass coefficients above.
+            This matrix is mostly useful for slender bodies (e.g. AUVs with torpedo shape)
+            -->
+            <linear_damping_forward_speed>
+              0 0 0 0 0 0
+            </linear_damping_forward_speed>
+            <!--
+            The quadratic damping coefficients can be provided as a diagonal (6 elements)
+            or a full matrix (36 coefficients), like the added-mass coefficients above
+            -->
             <quadratic_damping>
               0 0 0 0 0 0
             </quadratic_damping>
-          </hydrodynamic_model>
-
-          <!-- This computes the added-mass and damping parameters for a sphere
-          in the fluid with the given radius -->
-          <hydrodynamic_model>
-            <type>sphere</type>
-            <radius>0</radius>
           </hydrodynamic_model>
 
         </link>
