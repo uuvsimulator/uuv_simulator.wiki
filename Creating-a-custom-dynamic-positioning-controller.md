@@ -301,4 +301,4 @@ The local planner in `uuv_control_interfaces` that is used per default by the `D
 
 ![RexROV - Waypoint following](https://github.com/uuvsimulator/uuv_simulator/wiki/images/tutorial_dp_controller/waypoint_following.png)
 
-You can now use this files as a template for you implementation. 
+You can now use this files as a template for your implementation. 
