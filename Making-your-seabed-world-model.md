@@ -137,8 +137,8 @@ To be able to load your seabed mesh in Gazebo, you need a SDF model describing i
 
 ```bash
 cd ~/catkin_ws/src
-catkin_create_pkg uuv_descriptions_example
-cd uuv_descriptions_example
+catkin_create_pkg uuv_tutorial_seabed_world
+cd uuv_tutorial_seabed_world
 mkdir world_models worlds launch
 mkdir world_models/seabed
 ```
@@ -146,15 +146,15 @@ mkdir world_models/seabed
 Let's create the files for our seabed model.
 
 ```bash
-cd ~/catkin_ws/src/uuv_descriptions_example/worlds
+cd ~/catkin_ws/src/uuv_tutorial_seabed_world/worlds
 touch CMakeLists.txt
-cd ~/catkin_ws/src/uuv_descriptions_example/world_models
+cd ~/catkin_ws/src/uuv_tutorial_seabed_world/world_models
 touch CMakeLists.txt
 cd seabed
 touch CMakeLists.txt model.config model.sdf
 ```
 
-Now copy the `seabed.stl` file into the folder `~/catkin_ws/src/uuv_descriptions_example/world_models/seabed`.  Starting with the `CMakeLists.txt` files, copy the text below to each file. In the file `world_models/CMakeLists.txt`, copy the file below
+Now copy the `seabed.stl` file into the folder `~/catkin_ws/src/uuv_tutorial_seabed_world/world_models/seabed`.  Starting with the `CMakeLists.txt` files, copy the text below to each file. In the file `world_models/CMakeLists.txt`, copy the file below
 
 ```cmake
 set(dirs
@@ -253,11 +253,11 @@ And finally, for `world_models/seabed/model.sdf`. The materials used below come 
 </sdf>
 ```
 
-Now, replace contents in the file  `~/catkin_ws/src/uuv_descriptions_example/CMakeLists.txt` for the following
+Now, replace contents in the file  `~/catkin_ws/src/uuv_tutorial_seabed_world/CMakeLists.txt` for the following
 
 ```cmake
 cmake_minimum_required(VERSION 2.8.3)
-project(uuv_descriptions_example)
+project(uuv_tutorial_seabed_world)
 
 find_package(catkin REQUIRED)
 find_package(gazebo REQUIRED) # this is only required to get gazebo's directories
@@ -290,7 +290,7 @@ you will see a `Seabed` model in the list at the *Insert* tab. Open Gazebo and d
 Now that the model is done, you can create a Gazebo world to load your scenario with the seabed model. Create a new world file as follows
 
 ```bash
-roscd uuv_descriptions_example
+roscd uuv_tutorial_seabed_world
 cd worlds
 touch example_underwater.world
 ```
@@ -359,7 +359,7 @@ and copy the following in this new `example_underwater.world` file
 </sdf>
 ```
 
-Now edit the file `~/catkin_ws/src/uuv_descriptions_example/worlds/CMakeLists.txt` and include the following
+Now edit the file `~/catkin_ws/src/uuv_tutorial_seabed_world/worlds/CMakeLists.txt` and include the following
 
 ```cmake
 find_package(gazebo REQUIRED)
@@ -376,7 +376,7 @@ install(FILES ${worlds}
 If you open the world file, Gazebo will already load the scenario with the seabed, sea surface and a sky.
 
 ```bash
-cd ~/catkin_ws/src/uuv_descriptions_example/worlds
+cd ~/catkin_ws/src/uuv_tutorial_seabed_world/worlds
 gazebo example_underwater.world
 ```
 
@@ -385,7 +385,7 @@ gazebo example_underwater.world
 In this last step, we can create a launch file for your world. Create the launch file as follows
 
 ```bash
-roscd uuv_descriptions_example
+roscd uuv_tutorial_seabed_world
 touch launch/example_underwater_world.launch
 ```
 
@@ -408,7 +408,7 @@ and include the following in the new `example_underwater_world.launch` file
 Now you can launch your world using
 
 ```bash
-roslaunch uuv_descriptions_example example_underwater_world.launch
+roslaunch uuv_tutorial_seabed_world example_underwater_world.launch
 ```
 
 Done! Now the custom seabed can be used for your simulation.
