@@ -98,7 +98,7 @@ export GAZEBO_MODEL_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0/models:${GAZEBO_MODEL
 export GAZEBO_PLUGIN_PATH=${GAZEBO_PREFIX}/lib:${GAZEBO_PREFIX}/lib/x86_64-linux-gnu:${GAZEBO_PLUGIN_PATH}
 ```
 
-After saving this changes, remember to source the ```.bashrc``` by either typing ```source ~/.bashrc``` in your terminal or reopening the terminal. Finally, clone the UUV simulator package in the folder ```~/catkin_ws/src``` and build your workspace using:
+After saving these changes, remember to source the ```.bashrc``` by either typing ```source ~/.bashrc``` in your terminal or reopening the terminal. Finally, clone the UUV simulator package in the folder ```~/catkin_ws/src``` and build your workspace using:
 
 ```bash
 cd ~/catkin_ws
