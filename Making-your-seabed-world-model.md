@@ -253,6 +253,17 @@ And finally, for `world_models/seabed/model.sdf`. The materials used below come 
 </sdf>
 ```
 
+The materials used in this example refer to the Gazebo world models already included in the UUV Simulator package. You can change them to, for example, the default materials provided by Gazebo, which are described [here](https://bitbucket.org/osrf/gazebo/src/7d7c37d66d00f1e5e3d96a90734bc61f1f75d8eb/media/materials/scripts/gazebo.material?at=default&fileviewer=file-view-default), such as:
+
+```xml
+<material>
+  <script>
+    <uri>file://media/materials/scripts/gazebo.material</uri>
+    <name>Gazebo/BlueTransparentOverlay</name>
+  </script>
+</material>
+```
+
 Now, replace contents in the file  `~/catkin_ws/src/uuv_tutorial_seabed_world/CMakeLists.txt` for the following
 
 ```cmake
