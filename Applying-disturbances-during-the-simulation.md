@@ -107,7 +107,11 @@ roslaunch uuv_control_utils apply_body_wrench.launch uuv_name:=rexrov starting_t
 
 It is not necessary to set force and torque components explicitly if they are supposed to be set to 0.0, the launch file already does that per default. The duration can be set to -1 if the wrench must be applied for an indefinitely amount of time.
 
-It is important to remember that the wrench will be applied on the center of mass of the vehicle's base link with respect to the inertial frame.
+It is important to remember that the wrench will be applied on the center of mass of the vehicle's base link with respect to the inertial frame. You can run the following launch file to see an example of this disturbance
+
+```bash
+roslaunch uuv_tutorial_disturbances tutorial_body_wrench.launch
+```
 
 # Current velocity
 
