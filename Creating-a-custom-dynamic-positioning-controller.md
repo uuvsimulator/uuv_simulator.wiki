@@ -134,7 +134,7 @@ When using the super class `DPControllerBase`, there is no need to add an contro
 
 The last part of the file is necessary for the ROS node to be executed. 
 
-```
+```python
 if __name__ == '__main__':
     print('Tutorial - DP Controller')
     rospy.init_node('tutorial_dp_controller')
@@ -158,7 +158,7 @@ chmod 777 tutorial_dp_controller.py
 
 Next step is to setup the launch file for the new controller. Create a new launch file as follows
 
-```
+```bash
 cd ~/catkin_ws/src/uuv_tutorial_dp_controller/launch
 touch start_tutorial_dp_controller.launch
 ```
@@ -217,7 +217,7 @@ Finally, the controller node has to be called, along with the correct parameters
 
 To start a small demonstration using the RexROV vehicle, you can create another launch file as follows
 
-```
+```bash
 cd ~/catkin_ws/src/uuv_tutorial_dp_controller/launch
 touch start_tutorial_dp_controller_demo.launch
 ```
