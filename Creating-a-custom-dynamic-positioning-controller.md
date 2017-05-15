@@ -292,7 +292,7 @@ This will start the Gazebo simulator with an instance of the RexROV vehicle with
 
 ![RexROV - Tutorial DP Controller Demo](https://github.com/uuvsimulator/uuv_simulator/wiki/images/tutorial_dp_controller/rviz_view.png)
 
-You can use one the modules from the `uuv_control_utils` package to send the vehicle some waypoints and see the controller in action. For example, use the default list of waypoints and send them by using
+You can use one the modules from the `uuv_control_utils` package to send the vehicle some waypoints and see the controller in action. For example, use the [default list of waypoints](https://github.com/uuvsimulator/uuv_simulator/blob/master/uuv_control/uuv_control_utils/config/example_waypoints.yaml) and send them by using
 
 ```bash
 roslaunch uuv_control_utils send_waypoints_file.launch uuv_name:=rexrov
