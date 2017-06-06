@@ -90,7 +90,7 @@ adjust `gazebo-7.0` below. You can find out which version you are using by typin
 ```bash
 source /usr/share/gazebo-7/setup.sh
 source /opt/ros/kinetic/setup.bash
-source $HOME/catkin_ws/devel/setup.sh
+source $HOME/catkin_ws/devel/setup.bash
 
 export GAZEBO_PREFIX=$HOME/catkin_ws/install
 export GAZEBO_RESOURCE_PATH=${GAZEBO_PREFIX}/share/gazebo-7.0:${GAZEBO_RESOURCE_PATH}
