@@ -28,6 +28,8 @@ We assume you are using at least Ubuntu 14.04.4 LTS and ROS Indigo, even though 
 
 ### Dependencies
 
+Checkout below the needed dependencies for both ROS Indigo and Kinetic. Choose the ones you need according to the ROS version you are using.
+
 #### Using UUV Simulator with ROS Indigo and Gazebo 7
 
 After the installation of ROS Indigo, the following packages are also needed:
@@ -136,3 +138,7 @@ In this case ```model_name``` refers to the vehicle model, which can be differen
 > The mapping of the joystick teleoperation node is set as default for the XBox 360 controller. Remapping is possible by passing the correct indexes of the desired axes in the launch file located in the ```uuv_vehicle_teleop```.
 
 > Sometimes Gazebo takes a while to close. Try ```killall -9 gzserver gzclient``` in case that happens.
+
+### Running the simulation remotely
+
+If you are having trouble running your application in multiple computers, you can try adding the hostnames and IP addresses to the `/etc/hosts` file of the computer running `roscore`. 
