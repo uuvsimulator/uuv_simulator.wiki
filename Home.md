@@ -28,6 +28,8 @@ We assume you are using at least Ubuntu 14.04.4 LTS and ROS Indigo, even though 
 
 ### Dependencies
 
+#### Using UUV Simulator with ROS Indigo and Gazebo 7
+
 After the installation of ROS Indigo, the following packages are also needed:
 
 ```
@@ -62,6 +64,8 @@ cd ros_controllers
 git checkout b4dc152
 cd ..
 ```
+
+#### Using UUV Simulator with ROS Kinetic and Gazebo 7
 
 If you installed ROS Kinetic, then install the following packages:
 
