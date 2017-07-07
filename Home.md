@@ -141,4 +141,4 @@ In this case ```model_name``` refers to the vehicle model, which can be differen
 
 ### Running the simulation remotely
 
-If you are having trouble running your application in multiple computers, you can try adding the hostnames and IP addresses to the `/etc/hosts` file of the computer running `roscore`. 
+If you are having trouble running your application in multiple computers, you can try adding the hostnames and IP addresses of your machines to the `/etc/hosts` file of the computer running `roscore`. 
