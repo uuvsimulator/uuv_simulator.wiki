@@ -153,7 +153,7 @@ Once the custom controller is done, you have to turn your Python script into an 
 
 ```bash
 cd ~/catkin_ws/src/uuv_tutorial_dp_controller/scripts
-chmod 777 tutorial_dp_controller.py
+chmod u+w tutorial_dp_controller.py
 ```
 
 Next step is to setup the launch file for the new controller. Create a new launch file as follows
